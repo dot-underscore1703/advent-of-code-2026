@@ -5,4 +5,4 @@ It does not contain any input data or solutions.
 If you have not and wish to solve the AoC yourself, please do not look at this repo.
 
 ## Programs
-You may build a program using `gcc <source filename>`. It will accept a file containing input data as its first arg.
+You may build a program using `gcc <source filename>`. It will accept a file containing input data as its first arg, and the part of the puzzle you wish to solve as the second arg.
